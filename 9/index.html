@@ -19,16 +19,17 @@ dialog{color:#fff;background:#101621;border:1px solid #3b4659;border-radius:20px
 </style></head><body>
 <svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs><path id="right" d="m9 5 7 7-7 7"/><path id="out" d="M5 19 19 5M6 5h13v13"/><path id="x" d="m5 5 14 14M19 5 5 19"/></defs></svg>
 <main><header><img src="yeoun.png" alt="여운"><span>YEOUN　/　WRITING CREW</span></header>
-<section class="hero"><div class="kicker">MISSION 09</div><h1>여운크루 9기 모집</h1><button class="action" data-open="film"><svg viewBox="0 0 16 16"><path d="M3 1 15 8 3 15Z"/></svg>모집 영상 보기 <small>01:08</small></button></section>
+<section class="hero"><div class="kicker">MISSION 09</div><h1>여운크루 9기 모집</h1><button class="action" data-open="film"><svg viewBox="0 0 16 16"><path d="M3 1 15 8 3 15Z"/></svg>모집 영상 보기 <small>01:00</small></button></section>
 <nav aria-label="9기 모집 안내">
 <button class="entry" data-open="criteria"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="18" rx="3"/><rect x="8" y="2" width="8" height="4" rx="1" fill="#10151e"/><path d="m8 13 3 3 5-6"/></svg><span><b>심사 기준</b><small>줄글 심사 항목 및 배점 · 100점 만점</small></span><svg viewBox="0 0 24 24"><use href="#right"/></svg></button>
 <a class="entry" href="https://chami2ng.github.io/yeoun/"><svg viewBox="0 0 24 24"><path d="M12 4H6a3 3 0 0 0-3 3v11a3 3 0 0 0 3 3h11a3 3 0 0 0 3-3v-6M8 16l1-4L19 2l3 3-10 10zM16 5l3 3"/></svg><span><b>모집 설문</b><small>9기 지원서 작성하기</small></span><svg viewBox="0 0 24 24"><use href="#out"/></svg></a>
 <a class="entry" href="https://yeoun-crew.g7mk4qk5rh.chatgpt.site/result"><svg viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.8"/><path d="m16 16 6 6m-15-11.5 2.5 2.5 4.5-5"/></svg><span><b>합격 조회</b><small>고유번호 찾기 · 심사 결과 확인</small></span><svg viewBox="0 0 24 24"><use href="#out"/></svg></a>
 </nav><footer><span>© YEOUN CREW</span><span>SINCE 2023.07.24</span></footer></main>
-<dialog id="film" aria-label="여운크루 9기 모집 영상"><button aria-label="영상 닫기"><svg viewBox="0 0 24 24"><use href="#x"/></svg></button><video src="yeoun-flight-09-v3.mp4" poster="mission.jpg" controls controlslist="nodownload" playsinline preload="none"></video></dialog>
+<dialog id="film" aria-label="여운크루 9기 모집 영상"><button aria-label="영상 닫기"><svg viewBox="0 0 24 24"><use href="#x"/></svg></button><video src="yeoun-flight-09-v4.mp4" poster="mission.jpg" controls controlslist="nodownload" playsinline preload="none"></video></dialog>
 <dialog id="criteria" aria-labelledby="rubric"><div class="top"><h2 id="rubric">줄글 심사기준</h2><button aria-label="닫기"><svg viewBox="0 0 24 24"><use href="#x"/></svg></button></div><dl><dt>주제와 연관성</dt><dd>30점</dd><dt>창의성</dt><dd>20점</dd><dt>가독성 &amp; 문장력</dt><dd>30점</dd><dt>인물 구성력</dt><dd>20점</dd></dl><div class="total">총점<strong>100점 만점</strong></div></dialog>
 <script>
 const video=document.querySelector('video')
 document.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>{const d=document.getElementById(b.dataset.open);d.showModal();if(d.id==='film')video.play().catch(()=>{})})
 document.querySelectorAll('dialog').forEach(d=>{d.querySelector('button').onclick=()=>d.close();d.onclick=e=>{if(e.target===d&&(e.clientX<d.getBoundingClientRect().left||e.clientX>d.getBoundingClientRect().right||e.clientY<d.getBoundingClientRect().top||e.clientY>d.getBoundingClientRect().bottom))d.close()};d.onclose=()=>{if(d.id==='film')video.pause()}})
 </script></body></html>
+
